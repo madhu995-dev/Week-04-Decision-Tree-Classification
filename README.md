@@ -1,0 +1,1 @@
+Separate walkthrough folder. The actual Sheet 3 sample code/data was not included in the Week 4 screenshots. This is a clearly labelled illustrative example; replace it with the supplied Sheet 3 walkthrough if exact reproduction is required.

@@ -1,0 +1,4 @@
+ILLUSTRATIVE WALKTHROUGH
+Rows=12; features=study_hours, attendance; target=passed.
+Test accuracy=1.000
+This is not the exact Sheet 3 walkthrough because that material was not supplied.

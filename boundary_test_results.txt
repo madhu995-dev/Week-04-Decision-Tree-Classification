@@ -1,0 +1,4 @@
+Empty input: PASS – safely rejected (Empty dataset: at least one row is required.)
+Single row: PASS – simple model prediction=7.50; cross-validation is not appropriate with one row.
+Zero/negative values: PASS – accepted; prediction at x=0 is -0.40.
+Duplicate rows: PASS – accepted; prediction at x=1 is 2.10.

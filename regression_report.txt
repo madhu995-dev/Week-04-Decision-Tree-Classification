@@ -1,0 +1,11 @@
+WEEK 4 – SEPARATE REGRESSION METRICS
+==========================================
+Data: 20 self-created synthetic numeric rows (fixed seed=24).
+Target is continuous, so regression metrics are used rather than class labels.
+Same 75/25 split used for all models.
+                         model     MAE    RMSE      R2
+Polynomial Regression degree 2  2.0789  2.6756  0.9977
+             Linear Regression 13.3552 17.7886  0.8997
+           Dummy mean baseline 53.7740 56.4606 -0.0108
+
+MAE/RMSE measure prediction error (lower is better); R² compares the model with a mean-target baseline (higher is generally better).
